@@ -41,4 +41,4 @@ daily_sales = (
     .saveAsTable(TARGET_TABLE)
 )
 
-print(f"Rows written to {TARGET_TABLE}: {daily_sales.count()}")
+print(f"Rows written to for sample  {TARGET_TABLE}: {daily_sales.count()}")
