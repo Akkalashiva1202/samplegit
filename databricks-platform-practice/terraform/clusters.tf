@@ -7,7 +7,7 @@ resource "databricks_cluster" "sales_job" {
   autoscale {
     min_workers = 2
 
-    max_workers = 12
+    max_workers = 10
   }
 
   spark_conf = {
